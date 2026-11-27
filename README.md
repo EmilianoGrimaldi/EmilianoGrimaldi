@@ -6,7 +6,7 @@ Estudiante en etapa final de la **Tecnicatura Universitaria en Programación en 
 
 - 🔭 **Enfoque actual:** Arquitectura limpia en capas, patrones de diseño (*Unit of Work*, *Repository*), seguridad basada en JWT/HttpOnly y desarrollo frontend moderno.
 - 🛒 **Experiencia de dominio:** Plataformas e-commerce transaccionales, gestión de inventario, control de estados y paneles administrativos con métricas en tiempo real.
-- 💼 **Disponibilidad:** 100% remoto | Jornada flexible o full-time.
+- 💼 **Disponibilidad:** Jornada flexible o full-time.
 - 📍 **Ubicación:** Buenos Aires, Argentina.
 
 ---
