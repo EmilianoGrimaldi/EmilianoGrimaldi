@@ -7,7 +7,7 @@ Estudiante avanzado de la **Tecnicatura Universitaria en Programación en la UTN
 - 🔭 **Enfoque actual:** Desarrollo fullstack con JavaScript, Node.js, Express y ecosistema React (Vite, Tailwind CSS).
 - 🛒 **Interés de dominio:** Plataformas transaccionales, e-commerce, consumo y diseño de APIs.
 - 💼 **Disponibilidad:** 100% remoto | Jornada flexible o full-time.
-- 📍 **Ubicación:** Quilmes, Buenos Aires, Argentina.
+- 📍 **Ubicación:** Buenos Aires, Argentina.
 
 ---
 
